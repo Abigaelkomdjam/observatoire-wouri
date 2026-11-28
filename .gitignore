@@ -4,3 +4,9 @@ fiche.env
 data/
 .venv*/
 __pycache__/
+.env
+fiche.env
+__pycache__/
+server.py
+data.py
+static/
